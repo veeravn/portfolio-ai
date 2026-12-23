@@ -4,5 +4,5 @@
 
 azure-functions
 azure-core
-openai~=3.68.0
+openai~=3.74.1
 azure-data-tables
